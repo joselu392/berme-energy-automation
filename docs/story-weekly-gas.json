@@ -1,41 +1,41 @@
 {
-  "week_start": "2026-11-16",
-  "week_end": "2026-11-22",
-  "weekly_mean_mwh": 85.06142857142856,
-  "weekly_mean_kwh": 0.08506142857142857,
-  "min_mwh": 79.65,
-  "max_mwh": 89.1,
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "weekly_mean_mwh": 86.86714285714287,
+  "weekly_mean_kwh": 0.08686714285714286,
+  "min_mwh": 82.77,
+  "max_mwh": 90.5,
   "historical_max_mwh": 240.0,
   "historical_max_date": "29 ago 2022",
-  "pct_vs_historical": -64.55773809523811,
+  "pct_vs_historical": -63.80535714285713,
   "daily": [
     {
-      "date": "2026-11-16",
-      "price_mwh": 87.89
+      "date": "2026-11-23",
+      "price_mwh": 89.87
     },
     {
-      "date": "2026-11-17",
-      "price_mwh": 82.85
+      "date": "2026-11-24",
+      "price_mwh": 89.06
     },
     {
-      "date": "2026-11-18",
-      "price_mwh": 83.96
+      "date": "2026-11-25",
+      "price_mwh": 90.5
     },
     {
-      "date": "2026-11-19",
-      "price_mwh": 79.65
+      "date": "2026-11-26",
+      "price_mwh": 85.59
     },
     {
-      "date": "2026-11-20",
-      "price_mwh": 84.27
+      "date": "2026-11-27",
+      "price_mwh": 85.69
     },
     {
-      "date": "2026-11-21",
-      "price_mwh": 87.71
+      "date": "2026-11-28",
+      "price_mwh": 82.77
     },
     {
-      "date": "2026-11-22",
-      "price_mwh": 89.1
+      "date": "2026-11-29",
+      "price_mwh": 84.59
     }
   ],
   "source": "MIBGAS PVB - producto Diario (D+1)"

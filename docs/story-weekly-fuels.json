@@ -1,12 +1,12 @@
 {
-  "week_start": "2026-11-10",
-  "week_end": "2026-11-16",
-  "gasoline_eur_l": 1.624214422,
-  "diesel_eur_l": 1.837213481,
-  "brent_eur_l_equiv": 0.5312458430459397,
-  "gasoline_change_pct": -3.7650837796843084,
-  "diesel_change_pct": -2.2150231260944286,
-  "brent_change_pct": 1.3315963897687855,
+  "week_start": "2026-11-17",
+  "week_end": "2026-11-23",
+  "gasoline_eur_l": 1.5600720459999997,
+  "diesel_eur_l": 1.7922594920000001,
+  "brent_eur_l_equiv": 0.5255376758791932,
+  "gasoline_change_pct": -3.9491322778071214,
+  "diesel_change_pct": -2.4468571271059503,
+  "brent_change_pct": -1.6066016261764404,
   "gasoline_historical_max": 2.14158,
   "gasoline_historical_date": "2022-06-20",
   "diesel_historical_max": 2.10048,
@@ -14,10 +14,6 @@
   "brent_historical_max": 0.7690754667702422,
   "brent_historical_date": "2022-03-08",
   "gasoline_trend": [
-    {
-      "date": "2026-09-28",
-      "value": 1.939726004
-    },
     {
       "date": "2026-10-05",
       "value": 1.8490983979999998
@@ -45,13 +41,13 @@
     {
       "date": "2026-11-16",
       "value": 1.624214422
+    },
+    {
+      "date": "2026-11-23",
+      "value": 1.5600720459999997
     }
   ],
   "diesel_trend": [
-    {
-      "date": "2026-09-28",
-      "value": 1.9344266589999999
-    },
     {
       "date": "2026-10-05",
       "value": 1.917638549
@@ -79,16 +75,20 @@
     {
       "date": "2026-11-16",
       "value": 1.837213481
+    },
+    {
+      "date": "2026-11-23",
+      "value": 1.7922594920000001
     }
   ],
   "brent_trend": [
     {
-      "date": "2026-11-16",
-      "value": 0.5305278922944822
+      "date": "2026-11-23",
+      "value": 0.5243904765183361
     },
     {
-      "date": "2026-11-17",
-      "value": 0.5319637937973972
+      "date": "2026-11-24",
+      "value": 0.5266848752400503
     }
   ],
   "source": "Comisión Europea Weekly Oil Bulletin (España) + EIA Brent + FX EUR/USD"
